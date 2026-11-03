@@ -1,5 +1,5 @@
 module ariia.logger {
-    requires lombok;
-    requires lawnha;
-    exports org.ariia.logging;
+	requires static lombok;
+	requires lawnha;
+	exports org.ariia.logging;
 }

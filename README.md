@@ -1,4 +1,4 @@
-# ariia  (2.1.1)
+# ariia (2.1.1)
 
 Ariia is a command line download manager and HTML UI interface Angular 11, Aurora 0.8.6 and Java 17.
 
@@ -50,12 +50,12 @@ ___
 - parallel download, using segment.
 - saved setting every 1 second.
 - support Google Chrome with extension.
-- support using Proxy [HTTP, HTTPS, SOCKS], COMING SOON JSCH(SSH)
+- support using Proxy [HTTP, HTTPS, SOCKS], COMING SOON JSCH (SSH)
 - support download from maven repository
 - supported arguments
 - save time while downloading, by spiriting download process and writing data to hard disk.
-- using cache memory, to reduce hate resulted by continuous writhing to (mechanical/old/magnet hard disk),
-  not test on ssd Hard Disk
+- using cache memory, to reduce hate resulted by continuous writhing to 
+  (mechanical/old/magnet hard disk), not test on ssd Hard Disk
 - solve the heat problem by reducing write time to hard disk - flush on fixed rate of time every 5s.
 
 ___ 

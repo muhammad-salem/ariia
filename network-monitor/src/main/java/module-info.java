@@ -1,5 +1,5 @@
 module ariia.network.monitor {
-    requires lombok;
+    requires static lombok;
     requires network.speed;
     requires network.connectivity;
     requires lawnha;

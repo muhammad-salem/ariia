@@ -1,5 +1,5 @@
 module ariia.utils {
-    requires lombok;
+    requires static lombok;
     requires lawnha;
     requires com.google.gson;
     exports org.ariia.args;
